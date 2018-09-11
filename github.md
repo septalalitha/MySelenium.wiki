@@ -11,3 +11,5 @@ If you are in develop branch, then it would create a new branch from develop. Wh
 | ------------- | ------------- |
 | `checkout -b` | for new branch |
 | `LMS-1234-Branch-name` | branch name |
+
+**Branch name convention**: `LMS-1234` is ticket number on **JIRA**. `LMS` represents project `id`. `Branch-name` represents a descriptive meaning of the task to achieve the following branch.
