@@ -1,0 +1,60 @@
+1. Initialise a git repository:
+
+`git init`
+
+2.Clone a repository:
+
+`git clone https://github.com/septalalitha/MySelenium.git`
+
+3. Create a new branch:
+If you are in develop branch, then it would create a new branch from develop. Which means the new branch will be exactly same as develop. 
+
+`git checkout -b LMS-1234-Branch-name`
+
+| Parameter  | Meaning |
+| ------------- | ------------- |
+| `checkout -b` | for new branch |
+| `LMS-1234-Branch-name` | branch name |
+
+**Branch name convention**: `LMS-1234` is ticket number on **JIRA**. `LMS` represents project `id`. `Branch-name` represents a descriptive meaning of the task to achieve the following branch.
+
+4. To get the status:
+
+`git status`
+
+The command shows the following : 
+The branch you are working on currently
+If the branch is up-to-date with origin
+If there is any unstaged changes
+If there are any changes that are ready to be committed.
+If there are changes that are committed but not merged.
+
+5. To add files
+
+`git add <filename> `
+` git add. `
+
+This command adds modified file to the staging Index.
+add. (includes all the modified files )
+
+staging Index -- It is area where git stores all the changes and ready to commit.
+
+6. Commit the changes:
+
+`git commit -m "<short messages on changes done>"`
+
+This command states we are doing commit for all the changes done on the current branch.
+
+7. To push on remote:
+
+`git push`
+
+This command pushes all the changes done to the remote.
+
+8. To pull from remote:
+
+`git pull`
+
+This command pulls all the changes done by everyone from remote.
+
+
