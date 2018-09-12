@@ -33,5 +33,16 @@ The Below process shows how to raise a bug/defect in JIRA
    sprint       : 2.0
 
 5. Click on create and the bug is created with unique number
-   
+
+
+*What features JIRA have*?
+
+1. Scrum board
+2. 
+
+*What JIRA offers that other bug tracking tools don't*?
+Custom filters: Create customer filters using Jira Query Language (JQL)
+Developer tool integrations: Integrate with developer tools for end-to-end traceability
+Customizable workflows: Create customizable workflows that map to any style of work
+Mobile apps: Move work forward from anywhere with Jira Mobile
  
