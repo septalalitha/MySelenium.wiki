@@ -12,9 +12,11 @@ If you are in develop branch, then it would create a new branch from develop. Wh
 `git checkout -b LMS-1234-Branch-name`
 
 | Parameter  | Meaning |
-| ------------- | ------------- |
+|-------------|-------------|
 | `checkout -b` | for new branch |
 | `LMS-1234-Branch-name` | branch name |
+
+
 
 **Branch name convention**: `LMS-1234` is ticket number on **JIRA**. `LMS` represents project `id`. `Branch-name` represents a descriptive meaning of the task to achieve the following branch.
 
@@ -55,6 +57,6 @@ This command pushes all the changes done to the remote.
 
 `git pull`
 
-This command pulls all the changes done by everyone from remote.
+This command pulls all the changes done by everyone from remote
 
 
